@@ -1,0 +1,5 @@
+Welcome to the ScannerForJava wiki!
+Here are the files related to my project Scanner for Java in Java 8 developed on BlueJ as a platform. This project was developed to make a Lexical Analyzer for the Java programming language in Java itself. According to wikibooks.org, "lexical analysis is the process of analyzing a stream of individual characters (normally arranged as lines), into a sequence of lexical tokens (tokenization. for instance of "words" and punctuation symbols that make up source code) to feed into the parser."
+This project does the same for any Java program given as an input, read from a .java file containing the source code to be parsed. Using the regex package for tokenizing keywords in the program and multiple switch statements and their cases for the rest of the tokens, the program created a .txt file for permanent storage of the tokenized program while displaying the same output on the console as well.
+I look forward to working on comparing this method of scanning a Java program with the conventional methods.
+Meanwhile, this project is available for being forked and optimized.
